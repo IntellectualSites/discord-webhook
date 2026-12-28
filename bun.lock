@@ -1,10 +1,11 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "disgit",
       "dependencies": {
-        "@cloudflare/workers-types": "^4.20250607.0",
+        "@cloudflare/workers-types": "^5.0.0",
         "@octokit/openapi-webhooks-types": "^12.0.3",
         "typescript": "^5.8.3",
         "wrangler": "^4.19.1",
@@ -36,7 +37,7 @@
 
     "@cloudflare/workerd-windows-64": ["@cloudflare/workerd-windows-64@1.20250607.0", "", { "os": "win32", "cpu": "x64" }, "sha512-fKp/Cgh4LG2XiqiVShGENVqZ+nZ6B19y3cqf2tRuHVPgRQgnYnEDneS8jJTkltC0gKJNp+cLawEe8DSDbQJ7Vg=="],
 
-    "@cloudflare/workers-types": ["@cloudflare/workers-types@4.20250607.0", "", {}, "sha512-OYmKNzC2eQy6CNj+j0go8Ut3SezjsprCgJyEaBzJql+473WAN9ndVnNZy9lj/tTyLV6wzpQkZWmRAKGDmacvkg=="],
+    "@cloudflare/workers-types": ["@cloudflare/workers-types@5.20261223.1", "", {}, "sha512-PEjuRkN/BvRDV2Wi56s2LQLjmQplNfApEa9eA27NLV+Nk5NGjSpoharpasnc16Dxs7TesTsu+fsN3FOqXdGiHA=="],
 
     "@cspotcode/source-map-support": ["@cspotcode/source-map-support@0.8.1", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.9" } }, "sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw=="],
 
