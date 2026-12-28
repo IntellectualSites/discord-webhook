@@ -1,7 +1,6 @@
 name = "intellectualsites"
 main = "src/index.ts"
-compatibility_date = "2022-11-10"
-usage_model = "bundled"
+compatibility_date = "2025-01-01"
 
 workers_dev = true
 
@@ -10,6 +9,9 @@ IGNORED_BRANCH_REGEX=""
 IGNORED_BRANCHES=""
 IGNORED_USERS=""
 IGNORED_PAYLOADS=""
+IGNORED_CHECK_RUNS=""
+DEBUG_PASTE=false
+EXECUTE_MERGE_QUEUE_BRANCHES=false
 
 # Uses secrets:
 # - GITHUB_WEBHOOK_SECRET

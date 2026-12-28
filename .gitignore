@@ -2,3 +2,7 @@
 node_modules/
 .storage
 .wrangler
+*.capnp
+
+test/headers.http
+test/body.json
